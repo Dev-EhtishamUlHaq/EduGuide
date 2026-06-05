@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Scholarships for Pakistani Students</title>
+    <link rel="stylesheet" href="Style/index.css">
+    <link rel="stylesheet" href="Style/scholarships.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <meta name="description" content="List of national and international scholarships for Pakistani students with realtime search and filters.">
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="top-container">
+
+            <div class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                Edu<span>Guide Pakistan</span>
+            </div>
+
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <a href="#" aria-label="YouTube">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="nav-bar">
+        <ul class="nav-links">
+            <li><a href="Index.html">Home</a></li>
+            <li><a href="Scholarships.html" class="active">Scholarships</a></li>
+            <li><a href="VisaGuides.html">Visa Guides</a></li>
+            <li><a href="AboutUs.html">About Us</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+<header class="page-header">
+    <div class="container">
+        <h1>Scholarships — Pakistan & International</h1>
+        <p class="lead">Browse 50 curated scholarships available to Pakistani students. Click any scholarship for details and application info.</p>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="controls">
+        <div class="search-wrap">
+            <input id="searchInput" type="search" placeholder="Search scholarships by name, country, or field..." aria-label="Search scholarships">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+
+        <div class="filters">
+            <label><input id="filterNational" type="checkbox" checked> National</label>
+            <label><input id="filterInternational" type="checkbox" checked> International</label>
+        </div>
+    </section>
+
+    <section id="list" class="scholarship-list">
+        <!-- Scholarship items (50 entries) -->
+
+        <!-- We'll include 50 items. Each item includes a visible card and a hidden .sch-details element used by the modal. -->
+
+        <!-- 1 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">HEC Undergraduate Scholarship</h3>
+            <p class="sch-meta">National • Merit-based</p>
+            <div class="sch-details" hidden>
+                <h2>HEC Undergraduate Scholarship</h2>
+                <p>Need- and merit-based tuition support for eligible Pakistani undergraduates at HEC-recognized institutions.</p>
+                <p><strong>Apply by:</strong> 2026-08-31</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>FA/FSc or equivalent with required marks</li>
+                    <li>Admission offer to participating university (where applicable)</li>
+                    <li>Proof of income for need-based component</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Fulbright Graduate Scholarship (USA)</h3>
+            <p class="sch-meta">International • Fully-funded</p>
+            <div class="sch-details" hidden>
+                <h2>Fulbright Graduate Scholarship</h2>
+                <p>Fully-funded scholarships for master's and PhD study in the United States with stipend, tuition, and health benefits.</p>
+                <p><strong>Apply by:</strong> 2026-10-01</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Bachelor's degree (for master's applicants)</li>
+                    <li>Strong academic record and references</li>
+                    <li>Statement of Purpose and GRE/TOEFL where required</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">DAAD Scholarships (Germany)</h3>
+            <p class="sch-meta">International • Masters & PhD</p>
+            <div class="sch-details" hidden>
+                <h2>DAAD Scholarships</h2>
+                <p>Multiple postgraduate scholarship programmes supporting study and research in Germany, including monthly stipend and travel allowance.</p>
+                <p><strong>Apply by:</strong> Varies by programme (check DAAD portal)</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Relevant degree for chosen programme</li>
+                    <li>Language requirements (German/English)</li>
+                    <li>Research proposal for PhD applicants</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Chevening Scholarships (UK)</h3>
+            <p class="sch-meta">International • One-year Masters</p>
+            <div class="sch-details" hidden>
+                <h2>Chevening Scholarships</h2>
+                <p>UK government’s global scholarship programme for leaders to pursue a one-year master's degree at any UK university.</p>
+                <p><strong>Apply by:</strong> 2026-11-03</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Minimum 2 years work experience</li>
+                    <li>Bachelor's degree with required classification</li>
+                    <li>Leadership potential and clear study plan</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 5 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Erasmus Mundus Joint Masters</h3>
+            <p class="sch-meta">International • Joint-degree</p>
+            <div class="sch-details" hidden>
+                <h2>Erasmus Mundus Joint Masters</h2>
+                <p>Scholarships for selected joint master programmes across European universities covering tuition and living costs.</p>
+                <p><strong>Apply by:</strong> Varies by programme</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Relevant bachelor's degree</li>
+                    <li>Strong academic references</li>
+                    <li>Language proficiency as specified</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 6 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">Punjab Educational Endowment Fund</h3>
+            <p class="sch-meta">National • Need & Merit</p>
+            <div class="sch-details" hidden>
+                <h2>Punjab Educational Endowment Fund</h2>
+                <p>Supports talented and needy students from Punjab for undergraduate and postgraduate studies.</p>
+                <p><strong>Apply by:</strong> Check the provincial portal</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Domicile of Punjab</li>
+                    <li>Academic merit and household income proof</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 7 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Turkiye Burslari (Turkey)</h3>
+            <p class="sch-meta">International • Fully-funded</p>
+            <div class="sch-details" hidden>
+                <h2>Turkiye Burslari</h2>
+                <p>Turkish government scholarships for undergraduate, master, and PhD study, including monthly stipend and accommodation.</p>
+                <p><strong>Apply by:</strong> 2026-03-31 (typical)</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Academic transcripts</li>
+                    <li>Language test if required</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 8 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">Ehsaas Undergraduate Scholarship</h3>
+            <p class="sch-meta">National • Need-based</p>
+            <div class="sch-details" hidden>
+                <h2>Ehsaas Undergraduate Scholarship</h2>
+                <p>Federal need-based support for students from low-income households to complete undergraduate degrees.</p>
+                <p><strong>Apply by:</strong> Announced each year</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Proof of low household income</li>
+                    <li>Admission to an accredited university</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 9 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Commonwealth Scholarships</h3>
+            <p class="sch-meta">International • Postgraduate</p>
+            <div class="sch-details" hidden>
+                <h2>Commonwealth Scholarships</h2>
+                <p>Funded scholarships for students from Commonwealth countries to pursue postgraduate study in the UK and other member countries.</p>
+                <p><strong>Apply by:</strong> Varies by country</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Excellent academic record</li>
+                    <li>Relevant references and research proposal</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 10 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">Sindh Merit Scholarship</h3>
+            <p class="sch-meta">National • Merit-based</p>
+            <div class="sch-details" hidden>
+                <h2>Sindh Merit Scholarship</h2>
+                <p>Provincial merit scholarships for students with outstanding academic performance residing in Sindh.</p>
+                <p><strong>Apply by:</strong> Check Sindh education department</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Domicile of Sindh</li>
+                    <li>Examination marks as specified</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 11 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Australia Awards Scholarships</h3>
+            <p class="sch-meta">International • Masters & PhD</p>
+            <div class="sch-details" hidden>
+                <h2>Australia Awards Scholarships</h2>
+                <p>Government of Australia-funded scholarships for developing country students to study full-time in Australia.</p>
+                <p><strong>Apply by:</strong> Varies by year</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Relevant bachelor degree</li>
+                    <li>Work experience may be required</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 12 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">China CSC Scholarship</h3>
+            <p class="sch-meta">International • Fully-funded</p>
+            <div class="sch-details" hidden>
+                <h2>China CSC Scholarship</h2>
+                <p>Chinese government scholarships for degree programs in China covering tuition, accommodation, and stipend.</p>
+                <p><strong>Apply by:</strong> Typically March-April</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Academic transcripts and recommendation letters</li>
+                    <li>Health certificate where required</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 13 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">KPK Merit Scholarship</h3>
+            <p class="sch-meta">National • Provincial</p>
+            <div class="sch-details" hidden>
+                <h2>Khyber Pakhtunkhwa Merit Scholarship</h2>
+                <p>Merit scholarships for talented students from KPK for higher education.</p>
+                <p><strong>Apply by:</strong> See KPK education portal</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>KPK domicile</li>
+                    <li>Academic merit</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 14 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Japanese Government (MEXT) Scholarships</h3>
+            <p class="sch-meta">International • Undergraduate/Postgraduate</p>
+            <div class="sch-details" hidden>
+                <h2>MEXT Scholarships</h2>
+                <p>Japanese government scholarships for study in Japan at various levels with monthly allowances and tuition coverage.</p>
+                <p><strong>Apply by:</strong> Varies (usually April-May)</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Relevant academic qualifications</li>
+                    <li>Language proficiency where required</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 15 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">Azizia Trust Scholarships</h3>
+            <p class="sch-meta">National • Private Trust</p>
+            <div class="sch-details" hidden>
+                <h2>Azizia Trust Scholarships</h2>
+                <p>Private trust scholarships focusing on needy and high-achieving students in selected regions.</p>
+                <p><strong>Apply by:</strong> Announced by trust</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Income proof and academic records</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 16 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Canada Vanier Scholarship</h3>
+            <p class="sch-meta">International • PhD</p>
+            <div class="sch-details" hidden>
+                <h2>Vanier Canada Graduate Scholarships</h2>
+                <p>Prestigious Canadian scholarship for doctoral studies supporting world-class doctoral students.</p>
+                <p><strong>Apply by:</strong> Varies by institution</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Outstanding academic achievement</li>
+                    <li>Research potential and reference letters</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 17 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">Pakistan Bait-ul-Mal Education Grants</h3>
+            <p class="sch-meta">National • Need-based</p>
+            <div class="sch-details" hidden>
+                <h2>Pakistan Bait-ul-Mal Education Grants</h2>
+                <p>Assistance for academically capable students from very low-income families to continue education.</p>
+                <p><strong>Apply by:</strong> See PBM announcements</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Proof of extreme need</li>
+                    <li>Academic transcripts</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 18 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Gates Cambridge Scholarships</h3>
+            <p class="sch-meta">International • Postgraduate (UK)</p>
+            <div class="sch-details" hidden>
+                <h2>Gates Cambridge Scholarships</h2>
+                <p>Full-cost scholarships for outstanding applicants to pursue a full-time postgraduate degree at the University of Cambridge.</p>
+                <p><strong>Apply by:</strong> University deadlines (usually Dec-Jan)</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Exceptional academic record</li>
+                    <li>References and research proposal</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 19 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">Federal Public Sector Scholarships</h3>
+            <p class="sch-meta">National • Government</p>
+            <div class="sch-details" hidden>
+                <h2>Federal Public Sector Scholarships</h2>
+                <p>Various government ministries provide scholarships to children of employees and for sector-specific training.</p>
+                <p><strong>Apply by:</strong> Varies</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Employment proof of sponsoring department</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 20 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Rhodes Scholarships</h3>
+            <p class="sch-meta">International • Postgraduate (UK)</p>
+            <div class="sch-details" hidden>
+                <h2>Rhodes Scholarships</h2>
+                <p>Highly competitive scholarships to study at the University of Oxford for exceptional students with strong leadership potential.</p>
+                <p><strong>Apply by:</strong> Country-specific deadlines</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Outstanding academic and leadership record</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 21 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">Higher Education Scholarships (Azad Jammu & Kashmir)</h3>
+            <p class="sch-meta">National • Regional</p>
+            <div class="sch-details" hidden>
+                <h2>AJK Higher Education Scholarships</h2>
+                <p>Regional scholarships for students from Azad Jammu & Kashmir region to pursue higher education.</p>
+                <p><strong>Apply by:</strong> See AJK education board</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>AJK domicile</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 22 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">New Zealand Scholarships (NZ)</h3>
+            <p class="sch-meta">International • Various</p>
+            <div class="sch-details" hidden>
+                <h2>New Zealand Scholarships</h2>
+                <p>Scholarships provided by NZ government for students from eligible countries for postgraduate study.</p>
+                <p><strong>Apply by:</strong> Varies</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Relevant academic background</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 23 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">Merit Scholarship for Minorities</h3>
+            <p class="sch-meta">National • Targeted</p>
+            <div class="sch-details" hidden>
+                <h2>Minorities Merit Scholarship</h2>
+                <p>Scholarships targeted at minority communities to help increase access to higher education.</p>
+                <p><strong>Apply by:</strong> Check ministry announcements</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Proof of minority community membership</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 24 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">IMF Scholarship Programmes (Short Courses)</h3>
+            <p class="sch-meta">International • Short-course</p>
+            <div class="sch-details" hidden>
+                <h2>IMF Scholarship Programmes</h2>
+                <p>Training and scholarship support for economists and public officials via short programmes and fellowships.</p>
+                <p><strong>Apply by:</strong> Varies</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Relevant professional experience</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 25 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">Punjab Merit Scholarship for Secondary</h3>
+            <p class="sch-meta">National • Secondary level</p>
+            <div class="sch-details" hidden>
+                <h2>Punjab Merit Scholarship (Secondary)</h2>
+                <p>Scholarships for high-performing secondary students to support continuation to higher secondary and beyond.</p>
+                <p><strong>Apply by:</strong> Provincial announcements</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>High exam performance in matriculation</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 26 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Asian Development Bank - Japan Scholarship Programme</h3>
+            <p class="sch-meta">International • Postgraduate</p>
+            <div class="sch-details" hidden>
+                <h2>ADB-JSP</h2>
+                <p>Funds postgraduate studies at selected universities in the Asia-Pacific region focusing on development-related fields.</p>
+                <p><strong>Apply by:</strong> Varies</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Relevant work experience and degree</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 27 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">Balochistan Talent Support Program</h3>
+            <p class="sch-meta">National • Regional</p>
+            <div class="sch-details" hidden>
+                <h2>Balochistan Talent Support</h2>
+                <p>Programmes to support talented students from Balochistan to pursue higher education.</p>
+                <p><strong>Apply by:</strong> Provincial notices</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Balochistan domicile</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 28 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Knight-Hennessy Scholars (Stanford)</h3>
+            <p class="sch-meta">International • Postgraduate</p>
+            <div class="sch-details" hidden>
+                <h2>Knight-Hennessy Scholars</h2>
+                <p>Comprehensive funding for graduate study at Stanford University for future global leaders.</p>
+                <p><strong>Apply by:</strong> Stanford deadlines</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Exceptional academic and leadership achievements</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 29 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">Higher Education Commission Grants (Research)</h3>
+            <p class="sch-meta">National • Research Grants</p>
+            <div class="sch-details" hidden>
+                <h2>HEC Research Grants</h2>
+                <p>Grants and scholarships for postgraduate research and PhD candidates at Pakistani institutions.</p>
+                <p><strong>Apply by:</strong> HEC announcements</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Accepted research proposal and supervisor endorsement</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 30 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Swiss Government Excellence Scholarships</h3>
+            <p class="sch-meta">International • Postgraduate/PhD</p>
+            <div class="sch-details" hidden>
+                <h2>Swiss Government Excellence Scholarships</h2>
+                <p>Funding for postgraduate researchers and artists to pursue studies in Switzerland.</p>
+                <p><strong>Apply by:</strong> Varies</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Strong academic credentials and research plan</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 31 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">Sindh Talent Support Scholarship</h3>
+            <p class="sch-meta">National • Regional</p>
+            <div class="sch-details" hidden>
+                <h2>Sindh Talent Support</h2>
+                <p>Supports talented students in Sindh province for higher education and skills training.</p>
+                <p><strong>Apply by:</strong> Provincial notices</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Sindh domicile and merit proof</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 32 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Rotary Foundation Global Grants</h3>
+            <p class="sch-meta">International • Various</p>
+            <div class="sch-details" hidden>
+                <h2>Rotary Foundation Grants</h2>
+                <p>Support for graduate study and humanitarian projects through Rotary clubs worldwide.</p>
+                <p><strong>Apply by:</strong> Check Rotary district</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Project proposal or academic application depending on grant type</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 33 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">University-conducted Scholarships (Various Pakistani Universities)</h3>
+            <p class="sch-meta">National • University-level</p>
+            <div class="sch-details" hidden>
+                <h2>University Scholarships</h2>
+                <p>Many public and private universities run their own merit and need-based scholarship schemes—check admissions sections for details.</p>
+                <p><strong>Apply by:</strong> Varies by university</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Admission application and supporting documents</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 34 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Korean Government Scholarships (KGSP)</h3>
+            <p class="sch-meta">International • Undergraduate/Postgraduate</p>
+            <div class="sch-details" hidden>
+                <h2>KGSP</h2>
+                <p>South Korean government scholarships for international students for degree studies with tuition and living allowances.</p>
+                <p><strong>Apply by:</strong> Varies</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Academic transcripts and language proof</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 35 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">NGO Scholarships (multiple NGOs)</h3>
+            <p class="sch-meta">National • NGO-funded</p>
+            <div class="sch-details" hidden>
+                <h2>NGO Scholarships</h2>
+                <p>Various NGOs provide scholarships and stipends for students in vulnerable communities—check local NGOs and their websites.</p>
+                <p><strong>Apply by:</strong> Varies</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Income/need proof and academic records</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 36 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Marshall Scholarships (UK)</h3>
+            <p class="sch-meta">International • Postgraduate</p>
+            <div class="sch-details" hidden>
+                <h2>Marshall Scholarships</h2>
+                <p>Scholarships for intellectually distinguished young leaders to study at graduate level in the United Kingdom.</p>
+                <p><strong>Apply by:</strong> Country-specific deadlines</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Excellent academic and leadership record</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 37 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">Zakat/Relief Scholarships</h3>
+            <p class="sch-meta">National • Religious Relief</p>
+            <div class="sch-details" hidden>
+                <h2>Zakat-funded Scholarships</h2>
+                <p>Zakat and other relief funds often provide tuition assistance to eligible students in need.</p>
+                <p><strong>Apply by:</strong> Varies by fund</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Proof of eligibility and income</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 38 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Erasmus+ Capacity Building Projects</h3>
+            <p class="sch-meta">International • Project Grants</p>
+            <div class="sch-details" hidden>
+                <h2>Erasmus+ Projects</h2>
+                <p>Projects and mobility opportunities that include scholarships and short-term mobility for students and staff.</p>
+                <p><strong>Apply by:</strong> Project calls</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Eligibility depends on project and partners</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 39 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">Special Talent Scholarships (Arts & Sports)</h3>
+            <p class="sch-meta">National • Talent-based</p>
+            <div class="sch-details" hidden>
+                <h2>Special Talent Scholarships</h2>
+                <p>Scholarships for students with exceptional arts, music, or sports talent at national level.</p>
+                <p><strong>Apply by:</strong> Varies</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Evidence of talent (portfolios, awards)</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 40 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Fondation Louis D. Scholarships (Europe)</h3>
+            <p class="sch-meta">International • Various</p>
+            <div class="sch-details" hidden>
+                <h2>Fondation Scholarships</h2>
+                <p>Various European foundations and trusts provide country-specific scholarships for postgraduate study.</p>
+                <p><strong>Apply by:</strong> Varies</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Specific to each foundation</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 41 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">Teachers' Scholarship Schemes</h3>
+            <p class="sch-meta">National • Profession-specific</p>
+            <div class="sch-details" hidden>
+                <h2>Teachers' Scholarships</h2>
+                <p>Scholarships for teachers to upgrade qualifications through sponsored master's and diploma programmes.</p>
+                <p><strong>Apply by:</strong> Varies by department</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Employment and service records</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 42 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Swedish Institute Scholarships</h3>
+            <p class="sch-meta">International • Masters</p>
+            <div class="sch-details" hidden>
+                <h2>Swedish Institute Scholarships</h2>
+                <p>Scholarships for international students pursuing master's programmes in Sweden with tuition and living support.</p>
+                <p><strong>Apply by:</strong> Varies</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Academic transcripts and motivation letter</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 43 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">Disabled Students Grants</h3>
+            <p class="sch-meta">National • Accessibility Support</p>
+            <div class="sch-details" hidden>
+                <h2>Disabled Students Grants</h2>
+                <p>Financial assistance and support services for students with disabilities to access higher education.</p>
+                <p><strong>Apply by:</strong> Varies</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Medical certificates and disability proof</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 44 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">GKS (Global Korea Scholarship) Research Fellowships</h3>
+            <p class="sch-meta">International • Research</p>
+            <div class="sch-details" hidden>
+                <h2>GKS Research Fellowships</h2>
+                <p>Fellowship programmes supporting research and academic collaboration in South Korea.</p>
+                <p><strong>Apply by:</strong> Varies</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Research proposal and supervisor invitation</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 45 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">Youth Talent Scholarships</h3>
+            <p class="sch-meta">National • Youth-focused</p>
+            <div class="sch-details" hidden>
+                <h2>Youth Talent Scholarships</h2>
+                <p>Initiatives to fund young entrepreneurs and students to pursue higher education and skill training.</p>
+                <p><strong>Apply by:</strong> Announced by programmes</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Project or academic proposal</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 46 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Endeavour Scholarships (Australia)</h3>
+            <p class="sch-meta">International • Short-term & Long-term</p>
+            <div class="sch-details" hidden>
+                <h2>Endeavour Scholarships</h2>
+                <p>Australian government-funded scholarships for study, research and professional development.</p>
+                <p><strong>Apply by:</strong> Varies</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Demonstrated academic and professional merit</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 47 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">Women's Education Scholarships</h3>
+            <p class="sch-meta">National • Gender-focused</p>
+            <div class="sch-details" hidden>
+                <h2>Women's Education Scholarships</h2>
+                <p>Programs to increase female participation in higher education through targeted scholarships.</p>
+                <p><strong>Apply by:</strong> Varies</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Female applicants with academic merit</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 48 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">Eiffel Excellence Scholarships (France)</h3>
+            <p class="sch-meta">International • Masters & PhD</p>
+            <div class="sch-details" hidden>
+                <h2>Eiffel Excellence Scholarships</h2>
+                <p>French government scholarships for outstanding international students to pursue master's and PhD programmes.</p>
+                <p><strong>Apply by:</strong> University deadlines</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Strong academic records and references</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 49 -->
+        <article class="sch-item" data-type="national">
+            <h3 class="sch-title">Sports Scholarships (Universities & Boards)</h3>
+            <p class="sch-meta">National • Sports-based</p>
+            <div class="sch-details" hidden>
+                <h2>Sports Scholarships</h2>
+                <p>Scholarships for athletes to pursue studies while representing institutions or regional teams.</p>
+                <p><strong>Apply by:</strong> Varies</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Sports performance records and recommendations</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- 50 -->
+        <article class="sch-item" data-type="international">
+            <h3 class="sch-title">UN Scholarships & Fellowships</h3>
+            <p class="sch-meta">International • Professional/Research</p>
+            <div class="sch-details" hidden>
+                <h2>United Nations Scholarships & Fellowships</h2>
+                <p>UN agencies and partner bodies occasionally offer fellowships and scholarships for research, training, and professional development.</p>
+                <p><strong>Apply by:</strong> Varies</p>
+                <p><strong>Requirements:</strong></p>
+                <ul>
+                    <li>Professional experience and project proposals</li>
+                </ul>
+            </div>
+        </article>
+
+    </section>
+
+</main>
+
+<!-- Modal -->
+<div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+        <div id="modalContent" class="modal-content"></div>
+    </div>
+</div>
+
+<script src="Script/scholarships.js"></script>
+
+</body>
+</html>

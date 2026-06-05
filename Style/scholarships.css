@@ -1,0 +1,47 @@
+/* Scholarship Page Styles */
+
+:root{--primary:#0f4c81;--secondary:#fcd116;--dark:#1a1e24;--light:#f6f8fb}
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{box-sizing:border-box;font-family:inherit}
+html,body{height:100%}
+body{margin:0;background:var(--light);color:var(--dark);font-family:'Poppins',sans-serif}
+
+.container{max-width:1100px;margin:30px auto;padding:0 20px}
+
+.page-header{background:linear-gradient(90deg,var(--primary),#185b91);color:white;padding:40px 0}
+.page-header .container h1{margin:0;font-size:1.8rem}
+.lead{opacity:.9;margin-top:8px}
+
+/* Search & Filter Controls */
+.controls{display:flex;gap:20px;align-items:center;justify-content:space-between;margin:20px 0}
+.search-wrap{position:relative;flex:1}
+.search-wrap input{width:100%;padding:12px 44px 12px 16px;border-radius:8px;border:1px solid #ddd;font-size:1rem}
+.search-wrap i{position:absolute;right:12px;top:50%;transform:translateY(-50%);color:#888}
+.filters label{margin-right:12px;font-weight:600}
+
+/* Scholarship Grid & Cards */
+.scholarship-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.sch-item{background:white;padding:16px;border-radius:10px;cursor:pointer;border:1px solid #eee;transition:transform .15s,box-shadow .15s}
+.sch-item:hover{transform:translateY(-6px);box-shadow:0 12px 30px rgba(0,0,0,.08)}
+.sch-title{font-size:1.05rem;margin-bottom:6px;color:var(--primary)}
+.sch-meta{font-size:.88rem;color:#666;margin-bottom:6px}
+.sch-details{display:none}
+
+/* Modal Dialog */
+.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;z-index:9999}
+.modal.open{display:flex}
+.modal-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.45)}
+.modal-panel{position:relative;background:white;width:min(900px,95vw);max-height:90vh;border-radius:10px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.3);display:flex;flex-direction:column}
+.modal-close{position:absolute;right:10px;top:8px;border:none;background:transparent;font-size:28px;line-height:1;cursor:pointer;color:#333}
+.modal-content{padding:28px;overflow:auto}
+.modal-content h2{margin-top:0;color:var(--primary)}
+.modal-content ul{padding-left:18px}
+
+@media(max-width:700px){
+    .controls{flex-direction:column;align-items:stretch}
+    .modal-panel{width:98vw}
+}
+
+/* Accessibility */
+.sch-item:focus{outline:3px solid rgba(15,76,129,.15)}
