@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CGPA Calculator - EduGuide Pakistan</title>
+    <link rel="stylesheet" href="Style/index.css">
+    <link rel="stylesheet" href="Style/cgpa.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="top-container">
+            <div class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                Edu<span>Guide Pakistan</span>
+            </div>
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="nav-bar">
+        <ul class="nav-links">
+            <li><a href="Index.html">Home</a></li>
+            <li><a href="Scholarships.html">Scholarships</a></li>
+            <li><a href="VisaGuides.html">Visa Guides</a></li>
+            <li><a href="AboutUs.html">About Us</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTENT -->
+    <section style="padding: 60px 20px; background: #f6f8fb;">
+        <div style="max-width: 1100px; margin: auto;">
+            <h1 style="color: #0f4c81; font-size: 2.2rem; margin-bottom: 20px;">CGPA Calculator</h1>
+            <p style="font-size: 1.05rem; line-height: 1.8; color: #333; margin-bottom: 40px;">
+                Calculate your Cumulative GPA (CGPA) by entering your semester grades and credit hours. Add multiple semesters to get your overall academic standing.
+            </p>
+
+            <div style="background: white; padding: 40px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);">
+                
+                <!-- Semesters Container -->
+                <div id="semestersContainer"></div>
+
+                <!-- Add Semester Button -->
+                <button id="addSemesterBtn" style="background: #0f4c81; color: white; border: none; padding: 12px 24px; border-radius: 8px; font-size: 1rem; cursor: pointer; margin: 20px 0; transition: 0.3s; display: flex; align-items: center; gap: 8px;">
+                    <i class="fa-solid fa-plus"></i> Add Semester
+                </button>
+
+                <!-- Result Section -->
+                <div id="resultSection" style="display: none; margin-top: 30px; padding: 25px; background: linear-gradient(135deg, #0f4c81, #1a6fa0); color: white; border-radius: 10px;">
+                    <h3 style="margin-top: 0;">Your CGPA Result</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 15px;">
+                        <div>
+                            <p style="opacity: 0.9; margin-bottom: 5px;">Overall CGPA</p>
+                            <h2 id="cgpaResult" style="margin: 0; font-size: 2rem;">0.00</h2>
+                        </div>
+                        <div>
+                            <p style="opacity: 0.9; margin-bottom: 5px;">Total Credit Hours</p>
+                            <h2 id="totalCredits" style="margin: 0; font-size: 2rem;">0</h2>
+                        </div>
+                        <div>
+                            <p style="opacity: 0.9; margin-bottom: 5px;">Total Semesters</p>
+                            <h2 id="totalCourses" style="margin: 0; font-size: 2rem;">0</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Calculate Button -->
+                <button id="calculateBtn" style="background: #fcd116; color: #0f4c81; border: none; padding: 14px 32px; border-radius: 8px; font-size: 1.05rem; font-weight: 600; cursor: pointer; margin-top: 20px; transition: 0.3s; width: 100%;">
+                    <i class="fa-solid fa-calculator"></i> Calculate CGPA
+                </button>
+
+                <!-- Reset Button -->
+                <button id="resetBtn" style="background: #ddd; color: #333; border: none; padding: 12px 24px; border-radius: 8px; font-size: 1rem; cursor: pointer; margin-top: 10px; width: 100%;">
+                    Reset All
+                </button>
+            </div>
+
+            <!-- Info Section -->
+            <div style="margin-top: 40px; background: #e8f4f8; padding: 25px; border-radius: 12px; border-left: 4px solid #0f4c81;">
+                <h3 style="color: #0f4c81; margin-top: 0;">How to Use</h3>
+                <ul style="color: #333; padding-left: 20px; line-height: 1.8;">
+                    <li>Enter your GPA (0-4.0) and credit hours for each semester</li>
+                    <li>Click the <strong>+ Add Semester</strong> button to add more semesters</li>
+                    <li>Enter all your semester data</li>
+                    <li>Click <strong>Calculate CGPA</strong> to see your overall GPA</li>
+                    <li>Use <strong>Remove</strong> button to delete individual semesters</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <div class="logo">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    Edu<span>Guide Pakistan</span>
+                </div>
+                <p>
+                    Helping Pakistani students discover
+                    scholarships, universities,
+                    study abroad opportunities,
+                    visa guidance and academic resources.
+                </p>
+            </div>
+            <div class="footer-right">
+                <p>
+                    Popular Resources:
+                    HEC Scholarships • CSC China • DAAD Germany •
+                    Türkiye Burslari • Erasmus Mundus • Fulbright
+                </p>
+                <br>
+                <p>
+                    Email: info@eduguidepk.com
+                </p>
+                <br>
+                <p>
+                    © 2026 EduGuide Pakistan.
+                    All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="Script/cgpa.js"></script>
+</body>
+</html>
